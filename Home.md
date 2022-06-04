@@ -5,7 +5,7 @@ _Provider list format_: a comma-separated list of counter providers. Each provid
 
 _Default value_: `System.Runtime`.
 
-_Example_:
+_Examples_:
 * `System.Runtime`
 * `System.Runtime[cpu-usage,alloc-rate,exception-count]`
 * `System.Runtime,Microsoft.AspNetCore.Hosting`
