@@ -7,9 +7,10 @@ _Default value_: `System.Runtime`.
 
 _Examples_:
 * `System.Runtime`
-* `System.Runtime[cpu-usage,alloc-rate,exception-count]`
-* `System.Runtime,Microsoft.AspNetCore.Hosting`
-* `System.Runtime[cpu-usage,alloc-rate,exception-count],Microsoft.AspNetCore.Hosting[total-requests,requests-per-second]`
+* `System.Runtime[cpu-usage,working-set]`
+* `System.Net.Http[http11-connections-current-total,http20-connections-current-total]`
+* `System.Runtime[cpu-usage,working-set],Microsoft.AspNetCore.Hosting`
+* `System.Runtime[cpu-usage,working-set],Microsoft.AspNetCore.Hosting[total-requests]`
 
 _Additional_:
 * [Well-known EventCounters in .NET](https://docs.microsoft.com/en-us/dotnet/core/diagnostics/available-counters)
