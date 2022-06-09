@@ -14,3 +14,5 @@ _Examples_:
 
 _Additional_:
 * [Well-known EventCounters in .NET](https://docs.microsoft.com/en-us/dotnet/core/diagnostics/available-counters)
+
+# Traces
