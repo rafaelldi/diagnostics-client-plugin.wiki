@@ -38,6 +38,7 @@ _Additional_:
 * [MetricsEventSource](https://github.com/dotnet/runtime/blob/main/src/libraries/System.Diagnostics.DiagnosticSource/src/System/Diagnostics/Metrics/MetricsEventSource.cs)
 
 # Traces
+## Providers
 _Provider list format_: a comma-separated list of `EventPipe` providers. Each provider in the format: `provider-name[:[flags][:[level][:[arguments]]]]`. And `arguments` in the format: `key1=value1;key2=value2`.
 
 _Examples_:
@@ -53,3 +54,8 @@ _Additional_:
 * [.NET runtime events](https://docs.microsoft.com/en-us/dotnet/fundamentals/diagnostics/runtime-events)
 * [CLR ETW Events](https://docs.microsoft.com/en-us/dotnet/framework/performance/clr-etw-events)
 * [EventSource](https://docs.microsoft.com/en-us/dotnet/core/diagnostics/eventsource)
+
+## Profiles
+* `cpu-sampling` - CPU usage and general .NET runtime information. `Microsoft-DotNETCore-SampleProfiler:0xF00000000000:EventLevel.Informational`, `Microsoft-Windows-DotNETRuntime:Keywords.Default:EventLevel.Informational`.
+* `gc-verbose` - GC collections and object allocation sampling. `Microsoft-Windows-DotNETRuntime:Keywords.GC|Keywords.GCHandle|Keywords.Exception:EventLevel.Verbose`.
+* `gc-collect` - GC collection at low overhead. `Microsoft-Windows-DotNETRuntime:Keywords.GC:EventLevel.Informational`.
