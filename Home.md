@@ -54,6 +54,7 @@ _Additional_:
 * [.NET runtime events](https://docs.microsoft.com/en-us/dotnet/fundamentals/diagnostics/runtime-events)
 * [CLR ETW Events](https://docs.microsoft.com/en-us/dotnet/framework/performance/clr-etw-events)
 * [EventSource](https://docs.microsoft.com/en-us/dotnet/core/diagnostics/eventsource)
+* [Traces and Logs](https://rafaelldi.blog/posts/logs-and-traces/)
 
 ## Profiles
 * `cpu-sampling` - CPU usage and general .NET runtime information. `Microsoft-DotNETCore-SampleProfiler:0xF00000000000:EventLevel.Informational`, `Microsoft-Windows-DotNETRuntime:Keywords.Default:EventLevel.Informational`.
