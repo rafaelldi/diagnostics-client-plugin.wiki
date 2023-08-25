@@ -1,4 +1,4 @@
-Documentation you can find [here](https://rafaelldi.blog/diagnostics-client-plugin/starter-topic.html).
+Documentation you can find [here](https://rafaelldi.github.io/diagnostics-client-plugin/starter-topic.html).
 
 # Traces
 ## Providers
