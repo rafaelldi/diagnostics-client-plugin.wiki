@@ -1,0 +1,1 @@
+Diagnostics Client plugin allows you to monitor your application's counters and metrics. This can be very handy as a first step in investigating a problem. With counters and metrics, you can get a bird's eye view of how your application is performing overall. They can give you a good clue as to what the next steps should be.
